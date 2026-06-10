@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeAlpha Music Player</title>
+    <link rel="stylesheet" href="Style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="player-container">
+        <div class="song-details">
+            <h2 id="title">Song Title</h2>
+            <h3 id="artist">Artist Name</h3>
+        </div>
+
+        <div class="progress-container">
+            <input type="range" id="progress" min="0" max="100" value="0">
+            <div class="time-stamps">
+                <span id="current-time">0:00</span>
+                <span id="duration">0:00</span>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="prev" class="action-btn"><i class="fas fa-backward"></i></button>
+            <button id="play" class="action-btn main-btn"><i class="fas fa-play"></i></button>
+            <button id="next" class="action-btn"><i class="fas fa-forward"></i></button>
+        </div>
+
+        <div class="volume-container">
+            <i class="fas fa-volume-down"></i>
+            <input type="range" id="volume" min="0" max="1" step="0.1" value="0.7">
+            <i class="fas fa-volume-up"></i>
+        </div>
+
+        <div class="playlist-section">
+            <h3><i class="fas fa-list"></i> Playlist</h3>
+            <ul id="playlist">
+                </ul>
+        </div>
+    </div>
+
+    <script src="JavaScript.js"></script>
+</body>
+</html>
